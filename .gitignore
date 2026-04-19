@@ -1,2 +1,5 @@
 .mcp.json
 .claude/
+__pycache__/
+batch_outputs/
+gradio_outputs/
